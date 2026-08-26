@@ -1,0 +1,42 @@
+# BLACK Insurance Analytics Dashboard - Requirements
+
+## Software
+- Microsoft Power BI Desktop (latest stable version recommended)
+
+## Data Source
+- CSV dataset: `data/black_insurance_dataset.csv`
+- Dataset size: 10,004 rows × 13 columns
+
+## Power BI Components
+- Power Query
+- DAX
+- Power BI Data Model
+- Power BI Visualizations
+- Slicers
+- KPI Cards
+- Matrix/Table Visuals
+
+## Dataset Fields
+- PolicyNumber
+- CustomerID
+- Gender
+- Age
+- PolicyType
+- PolicyStartDate
+- PolicyEndDate
+- PremiumAmount
+- CoverageAmount
+- ClaimNumber
+- ClaimDate
+- ClaimAmount
+- ClaimStatus
+
+## Recommended Environment
+- Windows 10/11
+- Microsoft Power BI Desktop
+- Minimum 8 GB RAM recommended
+
+## Python Requirements
+No Python packages are required to open or use the Power BI dashboard.
+
+This is primarily a **Power BI project**, so `requirements.txt` documents the required software, data source, and Power BI components rather than Python packages.
